@@ -1,0 +1,46 @@
+# IDEs and Editors
+.idea/
+.vscode/
+*.iml
+*.iws
+.project
+.settings/
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Backend (Spring Boot / Maven)
+# =========================
+back/target/
+back/logs/
+back/*.class
+back/*.jar
+back/*.war
+# Ignore Maven Wrapper generated files (if you don't want them in git)
+# back/.mvn/
+
+# =========================
+# Frontend (Vue / Node.js)
+# =========================
+front/node_modules/
+front/dist/
+front/dist-ssr/
+front/test-results/
+front/coverage/
+front/.npm/
+front/.eslintcache
+front/.stylelintcache
+
+# local env files
+front/.env.local
+front/.env.*.local

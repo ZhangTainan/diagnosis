@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.mapper.StudentMapper">
+  <resultMap id="genderCountMap" type="java.util.Map">
+    <result property="gender" column="gender" javaType="string"/>
+    <result property="count" column="count" javaType="long"/>
+  </resultMap>
+
+  <select id="getGenderCount" resultMap="genderCountMap">
+    SELECT gender, COUNT(*) as count FROM student GROUP BY gender
+  </select>
+</mapper>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.mapper.GradesMapper">
+  <!-- 查询各科平均分 -->
+  <select id="getAverageScores" resultType="java.util.Map">
+    SELECT
+    AVG(yuwen) as 语文,
+    AVG(shuxue) as 数学,
+    AVG(yingyu) as 英语,
+    AVG(wuli) as 物理,
+    AVG(huaxue) as 化学,
+    AVG(shengwu) as 生物
+    FROM student.grades
+  </select>
+
+  <!-- 其他SQL语句 -->
+</mapper>
